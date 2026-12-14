@@ -1,5 +1,7 @@
 # CyberAgents Exchange Submit — Claude Desktop & Cowork
 
+[![CyberAgents Exchange](https://img.shields.io/endpoint?url=https%3A%2F%2Fexchange.tenable.com%2Fapi%2Fskills%2Fcyberagents-exchange-submit-desktop%2Fbadge.json&style=flat-square)](https://exchange.tenable.com/skills/cyberagents-exchange-submit-desktop/)
+
 A Claude skill that walks you through submitting a cybersecurity AI agent, skill, MCP server or playbook to the [Tenable CyberAgents Exchange](https://exchange.tenable.com) from **Claude Desktop**, **claude.ai** or **Claude Cowork**. You don't need a terminal or Claude Code.
 
 It is the sibling of the [Claude Code submission builder](https://github.com/jtbuchanan-tenb/cyberagent-exchange-submission-builder). Both apply the same Exchange rules. This edition is built for the cloud sandbox those apps run in, and it adds support for **repositories that contain several listings**.
